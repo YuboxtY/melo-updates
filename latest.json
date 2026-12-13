@@ -1,20 +1,21 @@
 {
-  "highlights": [
-    "Solo versiones originales: Melo rechaza las versiones censuradas (clean, edited, radio) y, si existe la explícita, elige esa.",
-    "La música ya no se pausa por cortes breves de la red, y al terminar una canción buscada sigue sonando música parecida.",
-    "«Guardar para escuchar» aparece solo en playlists sin guardar y te deja elegir teléfono, nube o caché; desaparece cuando todo está guardado.",
-    "Nueva cabecera de playlist con fondo de carátula y estados claros, y una pantalla de importación renovada con vista previa de canciones.",
-    "Registro, inicio de sesión y JAM: mensajes de error claros, opción de reintentar y nombres validados."
-  ],
+  "tag_name": "v0.36.1",
   "draft": false,
-  "tag_name": "v0.36.0",
-  "prerelease": false,
   "assets": [
     {
-      "digest": "sha256:d0684e3e8b963b9537be10be3b750061459a3b1c5dab7f8454d00151cfebe11f",
-      "browser_download_url": "https://github.com/YuboxtY/melo-updates/releases/download/v0.36.0/Melo-0.36.0-android-arm64.apk",
-      "size": 66154769,
-      "name": "Melo-0.36.0-android-arm64.apk"
+      "name": "Melo-0.36.1-android-arm64.apk",
+      "digest": "sha256:d203053327ef3eb48727bef740fe68926534829c633a5cdaee07a7e5281198d7",
+      "size": 66177897,
+      "browser_download_url": "https://github.com/YuboxtY/melo-updates/releases/download/v0.36.1/Melo-0.36.1-android-arm64.apk"
     }
+  ],
+  "prerelease": false,
+  "highlights": [
+    "Escucha con datos móviles con un audio más ligero. Si falla un fragmento, las demás peticiones siguen activas.",
+    "La música se recupera tras cortes de red y sigue al terminar una canción buscada.",
+    "Melo recupera el audio guardado si se cierra durante un cambio de versión.",
+    "Al actualizar playlists de Spotify, Melo comprueba toda la lista, incluidas las canciones del medio.",
+    "JAM distingue grabaciones con el mismo título, sincroniza a los invitados y reintenta las pausas que fallan.",
+    "Busca desde Inicio, controla las pistas desde la pantalla de bloqueo y sigue escuchando durante las transferencias."
   ]
 }
